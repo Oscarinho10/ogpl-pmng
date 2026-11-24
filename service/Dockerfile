@@ -19,7 +19,6 @@ WORKDIR /app
 # Copiar el JAR generado
 COPY --from=build /app/target/*.jar app.jar
 # Puerto de Spring Boot
-EXPOSE
-8081
+EXPOSE 8081
 # Ejecutar aplicación
 ENTRYPOINT ["java", "-jar", "app.jar"]
