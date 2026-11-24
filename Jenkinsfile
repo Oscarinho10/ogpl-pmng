@@ -12,7 +12,7 @@ pipeline {
             steps {
                 echo 'Parando servicios...'
                 sh '''
-                    docker-compose -p ${COMPOSE_PROJECT_NAME} -f ${COMPOSE_FILE} --env-file ${ENV_FILE} down
+                    docker compose -p ${COMPOSE_PROJECT_NAME} -f ${COMPOSE_FILE} --env-file ${ENV_FILE} down
                 '''
             }
         }
